@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("/static/thar.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            animation: slideBg 25s linear infinite;
+        }
+
+        @keyframes slideBg {
+            from { background-position: 0 0; }
+            to { background-position: 100% 0; }
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(3px);
+            z-index: 1;
+        }
+
+        .title {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-size: 42px;
+            font-weight: bold;
+            z-index: 3;
+            text-shadow: 0 0 12px black;
+        }
+
+        /* Bottom card section */
+        .bottom-panel {
+            position: fixed;
+            bottom: 0;
+            width: 80%;
+            padding: 25px;
+            z-index: 3;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(5px);
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.18);
+            padding: 18px;
+            border-radius: 18px;
+            color: white;
+            backdrop-filter: blur(6px);
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .card h2 {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            margin-top: 12px;
+            padding: 10px;
+            width: 100%;
+            background: #00aaff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0088dd;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<h1 class="title">CAR WASH DASHBOARD</h1>
+
+<!-- Bottom panel that stays fixed -->
+<div class="bottom-panel">
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>Basic Wash</h2>
+            <p>Exterior wash, rinse & dry</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Deep Clean</h2>
+            <p>Full wash + wheels + wax</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Interior Clean</h2>
+            <p>Vacuum + dashboard polishing</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Premium Wash</h2>
+            <p>Complete inside & outside detailing</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

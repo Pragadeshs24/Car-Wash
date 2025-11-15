@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask CRUD</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/36/Mahindra_Thar_2020.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            backdrop-filter: blur(2px);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.65);
+            width: 60%;
+            margin: 50px auto;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        input, button {
+            padding: 10px;
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        a { color: yellow; font-weight: bold; }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
